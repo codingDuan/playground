@@ -1,0 +1,15 @@
+{"id": "H01", "question": "签两年的劳动合同，试用期多长？", "gold_doc": "07_入职指南.md", "gold_span": "劳动合同期限一年以上不满三年的，试用期为两个月"}
+{"id": "H02", "question": "晋升评审是什么形式？", "gold_doc": "08_绩效考核.md", "gold_span": "晋升评审采用述职答辩形式"}
+{"id": "H03", "question": "公司有通勤班车吗？", "gold_doc": "09_福利保障.md", "gold_span": "公司另提供往返主要地铁站的免费班车"}
+{"id": "H04", "question": "会议室视频设备坏了怎么办？", "gold_doc": "10_会议室预订.md", "gold_span": "设备故障的，可以拨打IT服务热线"}
+{"id": "H05", "question": "公司电脑丢了要自己赔钱吗？", "gold_doc": "05_办公设备.md", "gold_span": "因个人保管不当导致丢失的，按设备残值赔偿"}
+{"id": "H06", "question": "体检可以带家属一起去吗？", "gold_doc": "09_福利保障.md", "gold_span": "员工直系亲属可以以协议价格自费参加"}
+{"id": "H07", "question": "年假没休完会怎么样？", "gold_doc": "02_请假制度.md", "gold_span": "当年未休完的带薪休假可顺延至次年三月三十一日"}
+{"id": "H08", "question": "晚上几点以后下班可以免费打车回家？", "gold_doc": "09_福利保障.md", "gold_span": "晚上二十二点后下班的员工"}
+{"id": "H09", "question": "婚假一共有几天？", "gold_doc": "02_请假制度.md", "gold_span": "可享受婚假十五天"}
+{"id": "H10", "question": "高铁出差一般员工能坐几等座？", "gold_doc": "03_差旅报销.md", "gold_span": "一般员工限二等座"}
+{"id": "H11", "question": "每年什么时候普调工资？", "gold_doc": "04_薪酬发放.md", "gold_span": "公司每年四月进行一次普调"}
+{"id": "H12", "question": "对考核结果有异议，多久内可以申诉？", "gold_doc": "08_绩效考核.md", "gold_span": "可在结果公布后七个工作日内向人力资源部提出书面申诉"}
+{"id": "H13", "question": "竞业限制期间公司每月补偿多少？", "gold_doc": "11_离职流程.md", "gold_span": "标准为离职前十二个月平均工资的百分之三十"}
+{"id": "H14", "question": "连续旷工几天公司可以解除合同？", "gold_doc": "01_考勤制度.md", "gold_span": "连续旷工三天"}
+{"id": "H15", "question": "公司提供免费的停车位吗？", "gold_doc": null, "gold_span": null}

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "A11Y-001",
+    "file": "res/layout/activity_main.xml",
+    "line": 15,
+    "rule": "missing_content_description",
+    "message": "ImageView 缺少 contentDescription，读屏无法播报",
+    "snippet": "android:id=\"@+id/cart_icon\""
+  },
+  {
+    "id": "A11Y-002",
+    "file": "res/layout/activity_main.xml",
+    "line": 21,
+    "rule": "touch_target_too_small",
+    "message": "可点击区域 32dp < 48dp，手指难以点中",
+    "snippet": "android:id=\"@+id/btn_close\""
+  },
+  {
+    "id": "A11Y-003",
+    "file": "res/layout/activity_main.xml",
+    "line": 8,
+    "rule": "text_size_dp",
+    "message": "字号使用 dp，用户调大系统字体时不会跟随放大",
+    "snippet": "android:id=\"@+id/title\""
+  },
+  {
+    "id": "A11Y-004",
+    "file": "res/layout/activity_main.xml",
+    "line": 31,
+    "rule": "hardcoded_text",
+    "message": "硬编码文本，无法多语言/读屏本地化",
+    "snippet": "android:text=\"Buy now\""
+  },
+  {
+    "id": "A11Y-005",
+    "file": "res/layout/item_product.xml",
+    "line": 23,
+    "rule": "missing_content_description",
+    "message": "装饰性星标 ImageView 缺少 contentDescription",
+    "snippet": "android:src=\"@drawable/ic_star\""
+  },
+  {
+    "id": "A11Y-006",
+    "file": "res/layout/item_product.xml",
+    "line": 8,
+    "rule": "missing_content_description",
+    "message": "商品图 ImageView 缺少 contentDescription",
+    "snippet": "android:id=\"@+id/product_image\""
+  },
+  {
+    "id": "A11Y-007",
+    "file": "res/layout/item_product.xml",
+    "line": 14,
+    "rule": "text_size_dp",
+    "message": "字号使用 dp",
+    "snippet": "android:id=\"@+id/price\""
+  },
+  {
+    "id": "A11Y-008",
+    "file": "res/layout/activity_cart.xml",
+    "line": 8,
+    "rule": "missing_content_description",
+    "message": "删除图标缺少 contentDescription",
+    "snippet": "android:id=\"@+id/delete_icon\""
+  },
+  {
+    "id": "A11Y-009",
+    "file": "res/layout/activity_cart.xml",
+    "line": 14,
+    "rule": "touch_target_too_small",
+    "message": "可点击区域 28dp < 48dp",
+    "snippet": "android:id=\"@+id/btn_minus\""
+  },
+  {
+    "id": "A11Y-010",
+    "file": "res/layout/activity_cart.xml",
+    "line": 21,
+    "rule": "missing_content_description",
+    "message": "（扫描器误报）banner 缺少 contentDescription",
+    "snippet": "android:id=\"@+id/banner\""
+  }
+]
