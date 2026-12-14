@@ -17,7 +17,7 @@
 **Harness 和模型自选**（例如 Claude Code 插件 / subagent、Codex、LangChain4j、LangGraph、AgentScope、自己写的 agent loop 等），开发过程中也可以使用任何 AI 工具。语言不限。
 
 ## 必须项（P0）
-1. **确定性评测器**：`eval --config x.json` 输出 Hit@K 和 MRR
+1. **确定性评测器**：`eval --config x.json [--split dev|holdout]` 输出 Hit@K 和 MRR
    - 分块：每篇文档按字符切成长度 `chunk_size`、相邻重叠 `overlap` 的片段
    - 检索：BM25 即可，不需要向量库（中文可以用 jieba 分词，或者直接按相邻两个字切分）
    - 命中：前 `top_k` 个片段中，任意一个来自 `gold_doc` 且包含完整的 `gold_span`
@@ -27,6 +27,10 @@
 4. **验收规则是确定性的**：dev 集提升且 holdout 不下降才接受新配置。holdout 集的问题和明细不能出现在**调参 Agent**（归因、提议）的上下文里。查询改写属于被测的检索流程，dev 和 holdout 都要经过它
 5. **实验记录**：每次实验写入只追加的日志。进程被 `kill -9` 后能续跑，已经评测过的配置不重复跑
 6. **输出报告**：最优配置、每轮指标变化、BadCase 归因分布
+7. **提供 3 个入口**（CLI 命令或 harness 里的命令均可）：
+   - `run`：开始调参；进程中断后再次执行即续跑
+   - `status`：列出已做过的实验和当前最优配置
+   - `report`：生成第 6 条的报告
 
 ## 加分项（P1）
 - `rewrite=true` 时用模型改写查询（改写本身是一次模型调用）。加入改写后，评测结果仍需可复现
